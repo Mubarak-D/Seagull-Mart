@@ -1,8 +1,11 @@
 import React from "react";
 import Hero from "@/components/Hero";
 import CategoryStrip from "@/components/CategoryStrip";
+import FeaturedProducts from "@/components/FeaturedProducts";
 import BulkCallout from "@/components/BulkCallout";
 import TrustPoints from "@/components/TrustPoints";
+import Testimonials from "@/components/Testimonials";
+import FAQSection from "@/components/FAQSection";
 import VisitContact from "@/components/VisitContact";
 import StickyWhatsAppButton from "@/components/StickyWhatsAppButton";
 
@@ -19,7 +22,13 @@ export default function Home() {
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
           <div className="flex items-center gap-2 group cursor-pointer">
-            <span className="text-2xl group-hover:rotate-12 transition-transform duration-300">🍫</span>
+            <svg className="w-7 h-7 text-primary group-hover:rotate-12 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              <line x1="7" y1="15" x2="7" y2="15" />
+              <line x1="12" y1="15" x2="12" y2="15" />
+              <line x1="17" y1="15" x2="17" y2="15" />
+            </svg>
             <span className="font-poppins font-extrabold text-base tracking-wider text-text-primary">
               SEAGULL <span className="text-primary font-bold">MART</span>
             </span>
@@ -28,6 +37,7 @@ export default function Home() {
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-8 text-[11px] font-extrabold uppercase tracking-wider text-text-secondary">
             <a href="#categories" className="hover:text-primary hover:scale-105 transition-all duration-200">Categories</a>
+            <a href="#products" className="hover:text-primary hover:scale-105 transition-all duration-200">Catalog</a>
             <a href="#deals" className="hover:text-primary hover:scale-105 transition-all duration-200">Bulk Deals</a>
             <a href="#contact" className="hover:text-primary hover:scale-105 transition-all duration-200">Store Info</a>
           </nav>
@@ -52,11 +62,20 @@ export default function Home() {
         {/* Categories */}
         <CategoryStrip />
 
+        {/* Featured Products Catalog */}
+        <FeaturedProducts />
+
         {/* Trust Points */}
         <TrustPoints />
 
         {/* Bulk Deals */}
         <BulkCallout />
+
+        {/* Customer Reviews */}
+        <Testimonials />
+
+        {/* FAQ Section */}
+        <FAQSection />
 
         {/* Map & Contact info */}
         <VisitContact />
@@ -66,7 +85,13 @@ export default function Home() {
       <footer className="w-full bg-gradient-to-b from-primary/5 to-primary/10 border-t border-primary/10 px-6 py-12 text-center text-sm text-text-secondary">
         <div className="max-w-7xl mx-auto space-y-6">
           <div className="flex justify-center items-center gap-1.5">
-            <span className="text-2xl">🍫</span>
+            <svg className="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              <line x1="7" y1="15" x2="7" y2="15" />
+              <line x1="12" y1="15" x2="12" y2="15" />
+              <line x1="17" y1="15" x2="17" y2="15" />
+            </svg>
             <span className="font-poppins font-extrabold text-lg tracking-wide text-text-primary font-bold">
               SEAGULL <span className="text-primary">MART</span>
             </span>

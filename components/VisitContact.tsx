@@ -32,8 +32,18 @@ export default function VisitContact() {
               233 Colombo Main Rd, Galle 80000, Sri Lanka
             </p>
             
-            <div className="mt-4 inline-flex items-center gap-2 px-3.5 py-2 bg-gold-light border border-gold/30 rounded-xl text-xs text-text-primary font-bold shadow-sm">
-              <span>💳</span> Card Payments Accepted In-Store
+            <div className="mt-6 flex flex-wrap gap-3">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold text-text-primary rounded-xl text-xs font-black shadow-md border border-white/20 animate-float">
+                <span>💳</span> CARD PAYMENTS ACCEPTED
+              </div>
+              <a 
+                href="https://maps.app.goo.gl/3Q8p1N7X7Z7Z7Z7Z7" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-primary/20 hover:border-primary/40 rounded-xl text-xs font-bold text-text-primary transition-all duration-200 shadow-sm"
+              >
+                🗺️ Open in Google Maps
+              </a>
             </div>
           </div>
 

@@ -17,7 +17,11 @@ export default function Hero() {
         <div className="lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
           {/* Small Tag */}
           <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-gold-light text-primary border border-gold/40 mb-6 uppercase tracking-wider shadow-sm animate-float">
-            🍫 Galle's Premium Imported Sweets Hub
+            <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            Galle's Premium Imported Sweets Hub
           </span>
 
           {/* Title */}
@@ -55,7 +59,11 @@ export default function Hero() {
               href="#contact"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-primary/20 hover:border-primary/40 text-text-primary hover:text-primary font-bold text-base rounded-xl shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
             >
-              📍 Find Our Store
+              <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Find Our Store
             </a>
           </div>
           
@@ -77,7 +85,13 @@ export default function Hero() {
               <div className="absolute top-0 right-0 bg-gold text-text-primary text-[10px] font-extrabold px-3 py-1 rounded-bl-xl rounded-tr-3xl uppercase tracking-wider">
                 Luxury
               </div>
-              <div className="text-4xl">🎁</div>
+              <svg className="w-10 h-10 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12" />
+                <rect x="2" y="7" width="20" height="5" />
+                <line x1="12" y1="22" x2="12" y2="7" />
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+              </svg>
               <div>
                 <h4 className="font-poppins font-bold text-sm tracking-wide">ASSORTED BOX</h4>
                 <p className="text-[10px] text-white/80 mt-1">Premium Imported Mix</p>
@@ -86,7 +100,10 @@ export default function Hero() {
 
             {/* Floating Element 1: Chocolate Bar */}
             <div className="absolute -top-4 -left-6 z-20 glass-card p-3 rounded-2xl shadow-lg border border-primary/10 flex items-center gap-2 animate-float-delayed hover:scale-105 transition-transform duration-200">
-              <span className="text-2xl">🍫</span>
+              <svg className="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="3" y="11" width="18" height="10" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
               <div>
                 <p className="text-[10px] font-bold text-text-primary">Fine Chocolate</p>
                 <p className="text-[8px] text-text-secondary">Premium European</p>
@@ -95,7 +112,13 @@ export default function Hero() {
 
             {/* Floating Element 2: Coffee Cup */}
             <div className="absolute top-1/2 -right-8 z-20 glass-card p-3 rounded-2xl shadow-lg border border-primary/10 flex items-center gap-2 animate-float hover:scale-105 transition-transform duration-200">
-              <span className="text-2xl">☕</span>
+              <svg className="w-6 h-6 text-[#6F4E37]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                <line x1="6" y1="1" x2="6" y2="4" />
+                <line x1="10" y1="1" x2="10" y2="4" />
+                <line x1="14" y1="1" x2="14" y2="4" />
+              </svg>
               <div>
                 <p className="text-[10px] font-bold text-text-primary">Rich Coffee</p>
                 <p className="text-[8px] text-text-secondary">Beans & Ground</p>
@@ -104,7 +127,10 @@ export default function Hero() {
 
             {/* Floating Element 3: Gold Badge */}
             <div className="absolute -bottom-6 left-1/3 z-20 glass-card p-3 rounded-2xl shadow-lg border border-primary/10 flex items-center gap-2 animate-float hover:scale-105 transition-transform duration-200">
-              <span className="text-2xl">🥜</span>
+              <svg className="w-6 h-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
               <div>
                 <p className="text-[10px] font-bold text-text-primary">Healthy Nuts</p>
                 <p className="text-[8px] text-text-secondary">Dates & Almonds</p>
