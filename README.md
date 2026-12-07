@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Seagull Mart
 
-## Getting Started
+Mobile-first landing and catalogue page for Seagull Mart, an imported chocolate and sweets shop in Galle, Sri Lanka. The one goal is to turn a passing visitor into a WhatsApp message or a visit to the shop.
 
-First, run the development server:
+## Features
+
+- Single page: hero, category strip, featured products, trust points, bulk-buying callout, testimonials, FAQ, and visit and contact details.
+- Every call to action is a WhatsApp link with a prefilled message, and a sticky WhatsApp button stays on screen. There is no cart or checkout.
+- `LocalBusiness` structured data and metadata for local search.
+- Static export, so it needs no server.
+
+## Tech stack
+
+Next.js (App Router, `output: "export"`), React, TypeScript, Tailwind CSS 4, ESLint.
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run lint
+npm run build    # static export to out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+No environment variables and no tests.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+app/          layout (fonts, metadata, JSON-LD) and the single page
+components/   Hero, CategoryStrip, FeaturedProducts, TrustPoints, BulkCallout,
+              Testimonials, FAQSection, VisitContact, StickyWhatsAppButton
+plan.md       Build plan, copy rules and launch blockers
+```
 
-## Learn More
+## Status
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Approved client concept, parked until launch. Before it goes live, the shop must confirm the phone number, opening hours and card-payment wording, and supply real product photos (see the blockers in `plan.md`).
