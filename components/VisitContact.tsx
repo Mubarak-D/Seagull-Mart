@@ -37,7 +37,7 @@ export default function VisitContact() {
                 <span>💳</span> CARD PAYMENTS ACCEPTED
               </div>
               <a 
-                href="https://maps.app.goo.gl/3Q8p1N7X7Z7Z7Z7Z7" 
+                href="https://www.google.com/maps/search/?api=1&query=Seagull%20Mart%20Chocolate%20Shop%2C%20233%20Colombo%20Main%20Rd%2C%20Galle%2080000%2C%20Sri%20Lanka" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-primary/20 hover:border-primary/40 rounded-xl text-xs font-bold text-text-primary transition-all duration-200 shadow-sm"
